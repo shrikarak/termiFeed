@@ -1,0 +1,7 @@
+httpx[http2]
+feedparser
+textual
+beautifulsoup4
+pytest
+pytest-httpx
+pytest-asyncio

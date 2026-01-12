@@ -1,0 +1,13 @@
+# A sample list of RSS/Atom feeds.
+# Create a copy of this file named 'feeds.txt' and add your own favorite feeds.
+
+# Tech News
+https://hn.algolia.com/rss
+http://rss.slashdot.org/Slashdot/slashdot
+https://www.theverge.com/rss/index.xml
+https://www.wired.com/feed/rss
+
+# Programming & Development
+https://planetpython.org/rss20.xml
+https://blog.rust-lang.org/feed.xml
+https://devblogs.microsoft.com/typescript/feed/

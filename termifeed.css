@@ -1,0 +1,60 @@
+/* termifeed.css - CSS for the TermiFeed application */
+
+/* --- General Layout --- */
+
+#main-container {
+    layout: horizontal;
+    overflow: hidden;
+}
+
+#article-list {
+    width: 35%;
+    border-right: solid $accent;
+}
+
+ArticleView {
+    width: 65%;
+    padding: 0 1;
+}
+
+
+/* --- State Management for Views --- */
+
+/* By default, the article detail view is hidden */
+ArticleView {
+    display: none;
+}
+
+/* When the parent container has the 'viewing-article' class,
+   we hide the list and show the detail view. */
+#main-container.viewing-article #article-list {
+    display: none;
+}
+
+#main-container.viewing-article ArticleView {
+    display: block;
+}
+
+
+/* --- Widget Styling --- */
+
+ArticleItem {
+    padding: 1;
+    height: auto;
+}
+
+ArticleItem:hover {
+    background: $surface-lighten-2;
+}
+
+ArticleItem .article-title {
+    text-style: bold;
+}
+
+ArticleItem .article-meta {
+    color: $text-muted;
+}
+
+#article-content {
+    /* Styles for the content will be applied via Markdown/Rich Text in the code */
+}
